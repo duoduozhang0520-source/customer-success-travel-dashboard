@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-10-19",
-  "period": "2026年1–9月",
+  "generatedAt": "2026-11-02",
+  "period": "2026年1–10月",
   "notes": {
     "expense": "企业支付净额，包含退款、退票等负向冲减",
-    "quota": "1–4月使用月度额度；5–7月按二季度额度÷3折算；8–9月按三季度额度÷3折算",
+    "quota": "1–4月使用月度额度；5–7月按二季度额度÷3折算；8–10月按三季度额度÷3折算",
     "coverage": "城市与路线用于描述交付出行覆盖，不代表交付结果或质量"
   },
   "summary": {
-    "people": 34,
-    "expensePeople": 34,
-    "spent": 527432.01,
-    "quota": 560000.0,
-    "usage": 0.941842875,
-    "remaining": 32567.99,
-    "records": 1983,
-    "cities": 63,
-    "warningPeople": 24,
-    "nearPeople": 5,
+    "people": 37,
+    "expensePeople": 37,
+    "spent": 596595.4,
+    "quota": 634000.0,
+    "usage": 0.9410022082018927,
+    "remaining": 37404.6,
+    "records": 2257,
+    "cities": 62,
+    "warningPeople": 25,
+    "nearPeople": 3,
     "overPeople": 6,
-    "overrunTotal": 116925.58,
-    "unusedTotal": 149493.57,
-    "top5Share": 0.400960381604446,
-    "top10Share": 0.6101642370928531,
+    "overrunTotal": 137645.52,
+    "unusedTotal": 175050.12,
+    "top5Share": 0.37994297307689595,
+    "top10Share": 0.5838377064254937,
     "typeTotals": {
-      "机票": 161764.03,
-      "火车": 125404.0,
-      "酒店": 240263.98
+      "机票": 173124.03,
+      "火车": 142932.0,
+      "酒店": 280539.37
     }
   },
   "monthly": [
@@ -109,6 +109,15 @@
       "records": 357,
       "people": 22,
       "cities": 63
+    },
+    {
+      "month": "10月",
+      "spent": 69163.39,
+      "quota": 74000.0,
+      "usage": 0.9346404054054054,
+      "records": 274,
+      "people": 23,
+      "cities": 11
     }
   ],
   "groups": [
@@ -116,55 +125,55 @@
       "group": "客户成功1组",
       "people": 8,
       "expensePeople": 8,
-      "spent": 157118.43,
-      "quota": 136000.0,
-      "usage": 1.1552825735294117,
-      "remaining": -21118.43,
-      "records": 433,
-      "cities": 24,
-      "warningPeople": 6,
+      "spent": 181266.53,
+      "quota": 158000.0,
+      "usage": 1.1472565189873418,
+      "remaining": -23266.53,
+      "records": 510,
+      "cities": 23,
+      "warningPeople": 7,
       "overPeople": 2,
       "nearPeople": 0
     },
     {
       "group": "客户成功2组",
-      "people": 7,
-      "expensePeople": 7,
-      "spent": 55747.98,
-      "quota": 52000.01,
-      "usage": 1.072076332293013,
-      "remaining": -3747.97,
-      "records": 168,
-      "cities": 13,
-      "warningPeople": 6,
+      "people": 9,
+      "expensePeople": 9,
+      "spent": 68856.24,
+      "quota": 62000.01,
+      "usage": 1.1105843370025263,
+      "remaining": -6856.23,
+      "records": 219,
+      "cities": 14,
+      "warningPeople": 8,
       "overPeople": 0,
-      "nearPeople": 2
+      "nearPeople": 1
     },
     {
       "group": "客户成功3组",
-      "people": 5,
-      "expensePeople": 5,
-      "spent": 138016.49,
-      "quota": 128000.0,
-      "usage": 1.078253828125,
-      "remaining": -10016.49,
-      "records": 652,
+      "people": 6,
+      "expensePeople": 6,
+      "spent": 158351.08,
+      "quota": 150000.0,
+      "usage": 1.0556738666666665,
+      "remaining": -8351.08,
+      "records": 746,
       "cities": 20,
       "warningPeople": 5,
       "overPeople": 3,
-      "nearPeople": 2
+      "nearPeople": 1
     },
     {
       "group": "客户成功4组",
       "people": 3,
       "expensePeople": 3,
-      "spent": 46944.13,
-      "quota": 78000.0,
-      "usage": 0.6018478205128205,
-      "remaining": 31055.87,
-      "records": 203,
+      "spent": 51453.41,
+      "quota": 90000.0,
+      "usage": 0.5717045555555555,
+      "remaining": 38546.59,
+      "records": 230,
       "cities": 12,
-      "warningPeople": 2,
+      "warningPeople": 0,
       "overPeople": 0,
       "nearPeople": 0
     },
@@ -172,11 +181,11 @@
       "group": "部门直属",
       "people": 11,
       "expensePeople": 11,
-      "spent": 129604.98,
-      "quota": 165999.99,
-      "usage": 0.7807529385995746,
-      "remaining": 36395.01,
-      "records": 527,
+      "spent": 136668.14,
+      "quota": 173999.99,
+      "usage": 0.7854491256005246,
+      "remaining": 37331.85,
+      "records": 552,
       "cities": 30,
       "warningPeople": 5,
       "overPeople": 1,
@@ -188,12 +197,12 @@
       "name": "万松祥",
       "department": "光合新知-入校项目组/智课团队/客户成功部",
       "group": "部门直属",
-      "spent": 22158.87,
-      "quota": 28000.0,
-      "usage": 0.7913882142857144,
-      "remaining": 5841.13,
-      "records": 81,
-      "activeMonths": 7,
+      "spent": 24921.37,
+      "quota": 32000.0,
+      "usage": 0.7787928125,
+      "remaining": 7078.63,
+      "records": 93,
+      "activeMonths": 8,
       "cityCount": 16,
       "refundRecords": 6,
       "topCities": [
@@ -242,8 +251,8 @@
       ],
       "byType": {
         "机票": 2630.0,
-        "火车": 6092.0,
-        "酒店": 13436.87
+        "火车": 7217.5,
+        "酒店": 15073.87
       },
       "monthly": [
         {
@@ -308,6 +317,13 @@
           "quota": 4000.0,
           "usage": 0.29975,
           "records": 6
+        },
+        {
+          "month": "10月",
+          "spent": 2762.5,
+          "quota": 4000.0,
+          "usage": 0.690625,
+          "records": 12
         }
       ],
       "labels": [
@@ -323,26 +339,26 @@
       "name": "任蚨呈",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功1组",
       "group": "客户成功1组",
-      "spent": 9237.5,
-      "quota": 24000.0,
-      "usage": 0.3848958333333333,
-      "remaining": 14762.5,
-      "records": 17,
-      "activeMonths": 5,
-      "cityCount": 7,
-      "refundRecords": 2,
+      "spent": 16456.74,
+      "quota": 28000.0,
+      "usage": 0.5877407142857142,
+      "remaining": 11543.26,
+      "records": 35,
+      "activeMonths": 6,
+      "cityCount": 8,
+      "refundRecords": 6,
       "topCities": [
         {
           "name": "昭通市",
-          "value": 4575.0
+          "value": 6355.0
+        },
+        {
+          "name": "昆明市",
+          "value": 3010.0
         },
         {
           "name": "北京市",
           "value": 2669.0
-        },
-        {
-          "name": "昆明市",
-          "value": 1710.0
         },
         {
           "name": "贵阳市",
@@ -353,8 +369,8 @@
           "value": 600.0
         },
         {
-          "name": "定州市",
-          "value": 104.0
+          "name": "长沙市",
+          "value": 480.0
         }
       ],
       "topRoutes": [
@@ -363,22 +379,22 @@
           "value": 2570.0
         },
         {
+          "name": "昆明市-昭通市",
+          "value": 2500.0
+        },
+        {
           "name": "昭通市-北京市",
           "value": 2330.0
         },
         {
           "name": "北京市-昆明市",
           "value": 1270.0
-        },
-        {
-          "name": "石家庄市-贵阳市",
-          "value": 820.0
         }
       ],
       "byType": {
-        "机票": 7584.0,
-        "火车": 418.5,
-        "酒店": 1235.0
+        "机票": 10044.0,
+        "火车": 677.5,
+        "酒店": 5735.24
       },
       "monthly": [
         {
@@ -443,14 +459,22 @@
           "quota": 4000.0,
           "usage": 1.019875,
           "records": 9
+        },
+        {
+          "month": "10月",
+          "spent": 7219.24,
+          "quota": 4000.0,
+          "usage": 1.80481,
+          "records": 18
         }
       ],
       "labels": [
-        "9月费用显著上升",
+        "10月费用显著上升",
+        "退款/退票记录较多",
         "出行城市较多"
       ],
-      "riskScore": 3,
-      "peerMedian": 9383.5,
+      "riskScore": 4,
+      "peerMedian": 13588.94,
       "risk": "中"
     },
     {
@@ -573,6 +597,13 @@
         },
         {
           "month": "9月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "10月",
           "spent": 0.0,
           "quota": 0.0,
           "usage": null,
@@ -710,6 +741,13 @@
           "quota": 0.0,
           "usage": null,
           "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
         }
       ],
       "labels": [
@@ -831,26 +869,32 @@
           "quota": 0.0,
           "usage": null,
           "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
         }
       ],
       "labels": [
-        "接近个人限制额度",
-        "高于同组中位数"
+        "接近个人限制额度"
       ],
-      "riskScore": 5,
-      "peerMedian": 4154.0,
-      "risk": "高"
+      "riskScore": 3,
+      "peerMedian": 5534.0,
+      "risk": "中"
     },
     {
       "name": "吴帆",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功1组",
       "group": "客户成功1组",
-      "spent": 7778.82,
+      "spent": 10224.82,
       "quota": 0.0,
       "usage": null,
-      "remaining": -7778.82,
-      "records": 34,
-      "activeMonths": 2,
+      "remaining": -10224.82,
+      "records": 47,
+      "activeMonths": 3,
       "cityCount": 9,
       "refundRecords": 3,
       "topCities": [
@@ -899,8 +943,8 @@
       ],
       "byType": {
         "机票": 0,
-        "火车": 2780.5,
-        "酒店": 4998.32
+        "火车": 3227.5,
+        "酒店": 6997.32
       },
       "monthly": [
         {
@@ -965,6 +1009,13 @@
           "quota": 0.0,
           "usage": null,
           "records": 22
+        },
+        {
+          "month": "10月",
+          "spent": 2446.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 13
         }
       ],
       "labels": [
@@ -973,7 +1024,7 @@
         "出行城市较多"
       ],
       "riskScore": 8,
-      "peerMedian": 9383.5,
+      "peerMedian": 13588.94,
       "risk": "高"
     },
     {
@@ -1088,6 +1139,13 @@
         },
         {
           "month": "9月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "10月",
           "spent": 0.0,
           "quota": 0.0,
           "usage": null,
@@ -1225,6 +1283,13 @@
           "quota": 0.0,
           "usage": null,
           "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
         }
       ],
       "labels": [
@@ -1239,14 +1304,14 @@
       "name": "姜晓林",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功4组",
       "group": "客户成功4组",
-      "spent": 24035.96,
-      "quota": 34000.0,
-      "usage": 0.70694,
-      "remaining": 9964.04,
-      "records": 82,
-      "activeMonths": 8,
+      "spent": 24206.96,
+      "quota": 38000.0,
+      "usage": 0.6370252631578948,
+      "remaining": 13793.04,
+      "records": 86,
+      "activeMonths": 9,
       "cityCount": 20,
-      "refundRecords": 4,
+      "refundRecords": 5,
       "topCities": [
         {
           "name": "北京市",
@@ -1293,7 +1358,7 @@
       ],
       "byType": {
         "机票": 7774.0,
-        "火车": 10026.0,
+        "火车": 10197.0,
         "酒店": 6235.96
       },
       "monthly": [
@@ -1359,37 +1424,43 @@
           "quota": 4000.0,
           "usage": 0.391,
           "records": 4
+        },
+        {
+          "month": "10月",
+          "spent": 171.0,
+          "quota": 4000.0,
+          "usage": 0.04275,
+          "records": 4
         }
       ],
       "labels": [
-        "高于同组中位数",
         "退款/退票记录较多",
         "出行城市较多"
       ],
-      "riskScore": 4,
-      "peerMedian": 12579.92,
-      "risk": "中"
+      "riskScore": 2,
+      "peerMedian": 15654.24,
+      "risk": "低"
     },
     {
       "name": "张丽影",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功2组",
       "group": "客户成功2组",
-      "spent": 14863.96,
+      "spent": 17707.46,
       "quota": 0.0,
       "usage": null,
-      "remaining": -14863.96,
-      "records": 53,
-      "activeMonths": 3,
+      "remaining": -17707.46,
+      "records": 66,
+      "activeMonths": 4,
       "cityCount": 11,
       "refundRecords": 0,
       "topCities": [
         {
           "name": "广州市",
-          "value": 3584.7
+          "value": 4404.7
         },
         {
           "name": "济南市",
-          "value": 2934.5
+          "value": 3854.5
         },
         {
           "name": "深圳市",
@@ -1410,26 +1481,26 @@
       ],
       "topRoutes": [
         {
+          "name": "广州市-济南市",
+          "value": 2220.0
+        },
+        {
+          "name": "济南市-广州市",
+          "value": 2140.0
+        },
+        {
           "name": "济南市-贵阳市",
           "value": 1630.0
         },
         {
           "name": "贵阳市-济南市",
           "value": 1335.0
-        },
-        {
-          "name": "济南市-广州市",
-          "value": 1320.0
-        },
-        {
-          "name": "广州市-济南市",
-          "value": 1300.0
         }
       ],
       "byType": {
-        "机票": 7075.0,
-        "火车": 2716.0,
-        "酒店": 5072.96
+        "机票": 8815.0,
+        "火车": 3235.5,
+        "酒店": 5656.96
       },
       "monthly": [
         {
@@ -1494,6 +1565,13 @@
           "quota": 0.0,
           "usage": null,
           "records": 22
+        },
+        {
+          "month": "10月",
+          "spent": 2843.5,
+          "quota": 0.0,
+          "usage": null,
+          "records": 13
         }
       ],
       "labels": [
@@ -1502,19 +1580,19 @@
         "出行城市较多"
       ],
       "riskScore": 9,
-      "peerMedian": 4154.0,
+      "peerMedian": 5534.0,
       "risk": "高"
     },
     {
       "name": "张腾蛟",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功1组",
       "group": "客户成功1组",
-      "spent": 38321.0,
-      "quota": 34000.0,
-      "usage": 1.1270882352941176,
-      "remaining": -4321.0,
-      "records": 168,
-      "activeMonths": 8,
+      "spent": 42466.0,
+      "quota": 38000.0,
+      "usage": 1.1175263157894737,
+      "remaining": -4466.0,
+      "records": 185,
+      "activeMonths": 9,
       "cityCount": 13,
       "refundRecords": 8,
       "topCities": [
@@ -1563,8 +1641,8 @@
       ],
       "byType": {
         "机票": 4000.0,
-        "火车": 16994.5,
-        "酒店": 17326.5
+        "火车": 18836.5,
+        "酒店": 19629.5
       },
       "monthly": [
         {
@@ -1629,6 +1707,13 @@
           "quota": 4000.0,
           "usage": 1.028645,
           "records": 22
+        },
+        {
+          "month": "10月",
+          "spent": 4145.0,
+          "quota": 4000.0,
+          "usage": 1.03625,
+          "records": 17
         }
       ],
       "labels": [
@@ -1638,21 +1723,137 @@
         "出行城市较多"
       ],
       "riskScore": 9,
-      "peerMedian": 9383.5,
+      "peerMedian": 13588.94,
+      "risk": "高"
+    },
+    {
+      "name": "户芯侨",
+      "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功2组",
+      "group": "客户成功2组",
+      "spent": 4085.26,
+      "quota": 0.0,
+      "usage": null,
+      "remaining": -4085.26,
+      "records": 10,
+      "activeMonths": 1,
+      "cityCount": 2,
+      "refundRecords": 0,
+      "topCities": [
+        {
+          "name": "深圳市",
+          "value": 750.0
+        },
+        {
+          "name": "阜阳市",
+          "value": 680.0
+        }
+      ],
+      "topRoutes": [
+        {
+          "name": "阜阳市-深圳市",
+          "value": 750.0
+        },
+        {
+          "name": "广州市-阜阳市",
+          "value": 680.0
+        }
+      ],
+      "byType": {
+        "机票": 1430.0,
+        "火车": 224.5,
+        "酒店": 2430.76
+      },
+      "monthly": [
+        {
+          "month": "1月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "2月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "3月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "4月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "5月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "6月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "7月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "8月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "9月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 4085.26,
+          "quota": 0.0,
+          "usage": null,
+          "records": 10
+        }
+      ],
+      "labels": [
+        "有费用但未匹配额度"
+      ],
+      "riskScore": 6,
+      "peerMedian": 5534.0,
       "risk": "高"
     },
     {
       "name": "房沛强",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功4组",
       "group": "客户成功4组",
-      "spent": 10328.25,
-      "quota": 24000.0,
-      "usage": 0.43034375,
-      "remaining": 13671.75,
-      "records": 53,
-      "activeMonths": 6,
+      "spent": 11592.21,
+      "quota": 28000.0,
+      "usage": 0.4140075,
+      "remaining": 16407.79,
+      "records": 57,
+      "activeMonths": 7,
       "cityCount": 12,
-      "refundRecords": 3,
+      "refundRecords": 4,
       "topCities": [
         {
           "name": "临沂市",
@@ -1700,7 +1901,7 @@
       "byType": {
         "机票": 2230.0,
         "火车": 2125.0,
-        "酒店": 5973.25
+        "酒店": 7237.21
       },
       "monthly": [
         {
@@ -1765,6 +1966,13 @@
           "quota": 4000.0,
           "usage": 0.273165,
           "records": 7
+        },
+        {
+          "month": "10月",
+          "spent": 1263.96,
+          "quota": 4000.0,
+          "usage": 0.31599,
+          "records": 4
         }
       ],
       "labels": [
@@ -1772,7 +1980,7 @@
         "出行城市较多"
       ],
       "riskScore": 2,
-      "peerMedian": 12579.92,
+      "peerMedian": 15654.24,
       "risk": "低"
     },
     {
@@ -1887,6 +2095,13 @@
           "quota": 0.0,
           "usage": null,
           "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
         }
       ],
       "labels": [
@@ -1901,9 +2116,9 @@
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功1组",
       "group": "客户成功1组",
       "spent": 12557.62,
-      "quota": 20000.0,
-      "usage": 0.627881,
-      "remaining": 7442.38,
+      "quota": 24000.0,
+      "usage": 0.5232341666666667,
+      "remaining": 11442.38,
       "records": 23,
       "activeMonths": 5,
       "cityCount": 7,
@@ -2020,25 +2235,32 @@
           "quota": 4000.0,
           "usage": 0.921485,
           "records": 9
+        },
+        {
+          "month": "10月",
+          "spent": 0.0,
+          "quota": 4000.0,
+          "usage": 0.0,
+          "records": 0
         }
       ],
       "labels": [
         "出行城市较多"
       ],
       "riskScore": 1,
-      "peerMedian": 9383.5,
+      "peerMedian": 13588.94,
       "risk": "低"
     },
     {
       "name": "朱伊静",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功2组",
       "group": "客户成功2组",
-      "spent": 3504.52,
+      "spent": 6068.52,
       "quota": 0.0,
       "usage": null,
-      "remaining": -3504.52,
-      "records": 17,
-      "activeMonths": 2,
+      "remaining": -6068.52,
+      "records": 26,
+      "activeMonths": 3,
       "cityCount": 3,
       "refundRecords": 1,
       "topCities": [
@@ -2075,8 +2297,8 @@
       ],
       "byType": {
         "机票": 0,
-        "火车": 1338.0,
-        "酒店": 2166.52
+        "火车": 1968.0,
+        "酒店": 4100.52
       },
       "monthly": [
         {
@@ -2141,14 +2363,20 @@
           "quota": 0.0,
           "usage": null,
           "records": 14
+        },
+        {
+          "month": "10月",
+          "spent": 2564.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 9
         }
       ],
       "labels": [
-        "有费用但未匹配额度",
-        "9月费用显著上升"
+        "有费用但未匹配额度"
       ],
-      "riskScore": 8,
-      "peerMedian": 4154.0,
+      "riskScore": 6,
+      "peerMedian": 5534.0,
       "risk": "高"
     },
     {
@@ -2156,9 +2384,9 @@
       "department": "光合新知-入校项目组/智课团队/客户成功部",
       "group": "部门直属",
       "spent": 24293.63,
-      "quota": 34000.0,
-      "usage": 0.7145185294117646,
-      "remaining": 9706.37,
+      "quota": 38000.0,
+      "usage": 0.6393060526315789,
+      "remaining": 13706.37,
       "records": 119,
       "activeMonths": 8,
       "cityCount": 16,
@@ -2275,6 +2503,13 @@
           "quota": 4000.0,
           "usage": 0.0,
           "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 0.0,
+          "quota": 4000.0,
+          "usage": 0.0,
+          "records": 0
         }
       ],
       "labels": [
@@ -2289,14 +2524,14 @@
       "name": "朱洛瑶",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功2组",
       "group": "客户成功2组",
-      "spent": 4040.5,
+      "spent": 5534.0,
       "quota": 0.0,
       "usage": null,
-      "remaining": -4040.5,
-      "records": 21,
-      "activeMonths": 3,
+      "remaining": -5534.0,
+      "records": 28,
+      "activeMonths": 4,
       "cityCount": 5,
-      "refundRecords": 2,
+      "refundRecords": 3,
       "topCities": [
         {
           "name": "深圳市",
@@ -2339,8 +2574,8 @@
       ],
       "byType": {
         "机票": 0,
-        "火车": 1694.5,
-        "酒店": 2346.0
+        "火车": 1990.0,
+        "酒店": 3544.0
       },
       "monthly": [
         {
@@ -2405,13 +2640,21 @@
           "quota": 0.0,
           "usage": null,
           "records": 14
+        },
+        {
+          "month": "10月",
+          "spent": 1493.5,
+          "quota": 0.0,
+          "usage": null,
+          "records": 7
         }
       ],
       "labels": [
-        "有费用但未匹配额度"
+        "有费用但未匹配额度",
+        "退款/退票记录较多"
       ],
-      "riskScore": 6,
-      "peerMedian": 4154.0,
+      "riskScore": 7,
+      "peerMedian": 5534.0,
       "risk": "高"
     },
     {
@@ -2501,6 +2744,13 @@
           "quota": 0.0,
           "usage": null,
           "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
         }
       ],
       "labels": [
@@ -2514,18 +2764,18 @@
       "name": "李子阳",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功1组",
       "group": "客户成功1组",
-      "spent": 9529.5,
-      "quota": 20000.0,
-      "usage": 0.476475,
-      "remaining": 10470.5,
-      "records": 15,
-      "activeMonths": 4,
+      "spent": 14620.26,
+      "quota": 24000.0,
+      "usage": 0.6091775,
+      "remaining": 9379.74,
+      "records": 24,
+      "activeMonths": 5,
       "cityCount": 7,
-      "refundRecords": 0,
+      "refundRecords": 1,
       "topCities": [
         {
           "name": "贵阳市",
-          "value": 3087.0
+          "value": 4157.0
         },
         {
           "name": "临沂市",
@@ -2533,7 +2783,7 @@
         },
         {
           "name": "北京市",
-          "value": 1390.0
+          "value": 2180.0
         },
         {
           "name": "昭通市",
@@ -2551,7 +2801,7 @@
       "topRoutes": [
         {
           "name": "临沂市-贵阳市",
-          "value": 2880.0
+          "value": 3950.0
         },
         {
           "name": "贵阳市-临沂市",
@@ -2559,7 +2809,7 @@
         },
         {
           "name": "遵义市-北京市",
-          "value": 1390.0
+          "value": 2180.0
         },
         {
           "name": "北京市-昭通市",
@@ -2567,9 +2817,9 @@
         }
       ],
       "byType": {
-        "机票": 7975.0,
-        "火车": 409.5,
-        "酒店": 1145.0
+        "机票": 9835.0,
+        "火车": 1063.5,
+        "酒店": 3721.76
       },
       "monthly": [
         {
@@ -2634,14 +2884,22 @@
           "quota": 4000.0,
           "usage": 0.30125,
           "records": 2
+        },
+        {
+          "month": "10月",
+          "spent": 5090.76,
+          "quota": 4000.0,
+          "usage": 1.27269,
+          "records": 9
         }
       ],
       "labels": [
+        "10月费用显著上升",
         "出行城市较多"
       ],
-      "riskScore": 1,
-      "peerMedian": 9383.5,
-      "risk": "低"
+      "riskScore": 3,
+      "peerMedian": 13588.94,
+      "risk": "中"
     },
     {
       "name": "李旻慧",
@@ -2755,6 +3013,13 @@
           "quota": 0.0,
           "usage": null,
           "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
         }
       ],
       "labels": [
@@ -2768,12 +3033,12 @@
       "name": "杨彬",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功4组",
       "group": "客户成功4组",
-      "spent": 12579.92,
-      "quota": 20000.0,
-      "usage": 0.628996,
-      "remaining": 7420.08,
-      "records": 68,
-      "activeMonths": 5,
+      "spent": 15654.24,
+      "quota": 24000.0,
+      "usage": 0.65226,
+      "remaining": 8345.76,
+      "records": 87,
+      "activeMonths": 6,
       "cityCount": 14,
       "refundRecords": 4,
       "topCities": [
@@ -2822,8 +3087,8 @@
       ],
       "byType": {
         "机票": 2608.0,
-        "火车": 3635.5,
-        "酒店": 6336.42
+        "火车": 4253.5,
+        "酒店": 8792.74
       },
       "monthly": [
         {
@@ -2888,27 +3153,131 @@
           "quota": 4000.0,
           "usage": 1.158385,
           "records": 21
+        },
+        {
+          "month": "10月",
+          "spent": 3074.32,
+          "quota": 4000.0,
+          "usage": 0.7685799999999999,
+          "records": 19
         }
       ],
       "labels": [
-        "9月费用显著上升",
         "退款/退票记录较多",
         "出行城市较多"
       ],
-      "riskScore": 4,
-      "peerMedian": 12579.92,
-      "risk": "中"
+      "riskScore": 2,
+      "peerMedian": 15654.24,
+      "risk": "低"
+    },
+    {
+      "name": "梁杏桦",
+      "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功2组",
+      "group": "客户成功2组",
+      "spent": 1954.0,
+      "quota": 0.0,
+      "usage": null,
+      "remaining": -1954.0,
+      "records": 10,
+      "activeMonths": 1,
+      "cityCount": 0,
+      "refundRecords": 2,
+      "topCities": [],
+      "topRoutes": [],
+      "byType": {
+        "机票": 0,
+        "火车": 496.0,
+        "酒店": 1458.0
+      },
+      "monthly": [
+        {
+          "month": "1月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "2月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "3月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "4月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "5月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "6月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "7月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "8月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "9月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 1954.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 10
+        }
+      ],
+      "labels": [
+        "有费用但未匹配额度"
+      ],
+      "riskScore": 6,
+      "peerMedian": 5534.0,
+      "risk": "高"
     },
     {
       "name": "汪智诚",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功3组",
       "group": "客户成功3组",
-      "spent": 42599.34,
-      "quota": 34000.0,
-      "usage": 1.2529217647058823,
-      "remaining": -8599.34,
-      "records": 223,
-      "activeMonths": 9,
+      "spent": 44788.18,
+      "quota": 38000.0,
+      "usage": 1.1786363157894737,
+      "remaining": -6788.18,
+      "records": 237,
+      "activeMonths": 10,
       "cityCount": 17,
       "refundRecords": 11,
       "topCities": [
@@ -2957,8 +3326,8 @@
       ],
       "byType": {
         "机票": 4600.0,
-        "火车": 8432.0,
-        "酒店": 29567.34
+        "火车": 8709.0,
+        "酒店": 31479.18
       },
       "monthly": [
         {
@@ -3023,27 +3392,35 @@
           "quota": 4000.0,
           "usage": 0.7310599999999999,
           "records": 16
+        },
+        {
+          "month": "10月",
+          "spent": 2188.84,
+          "quota": 4000.0,
+          "usage": 0.5472100000000001,
+          "records": 14
         }
       ],
       "labels": [
         "超过个人限制额度",
+        "高于同组中位数",
         "退款/退票记录较多",
         "出行城市较多"
       ],
-      "riskScore": 7,
-      "peerMedian": 24265.08,
+      "riskScore": 9,
+      "peerMedian": 24673.61,
       "risk": "高"
     },
     {
       "name": "王佳琦",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功1组",
       "group": "客户成功1组",
-      "spent": 4469.5,
+      "spent": 7076.5,
       "quota": 0.0,
       "usage": null,
-      "remaining": -4469.5,
-      "records": 12,
-      "activeMonths": 2,
+      "remaining": -7076.5,
+      "records": 23,
+      "activeMonths": 3,
       "cityCount": 2,
       "refundRecords": 1,
       "topCities": [
@@ -3068,8 +3445,8 @@
       ],
       "byType": {
         "机票": 0,
-        "火车": 2099.5,
-        "酒店": 2370.0
+        "火车": 3123.5,
+        "酒店": 3953.0
       },
       "monthly": [
         {
@@ -3134,14 +3511,20 @@
           "quota": 0.0,
           "usage": null,
           "records": 11
+        },
+        {
+          "month": "10月",
+          "spent": 2607.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 11
         }
       ],
       "labels": [
-        "有费用但未匹配额度",
-        "9月费用显著上升"
+        "有费用但未匹配额度"
       ],
-      "riskScore": 8,
-      "peerMedian": 9383.5,
+      "riskScore": 6,
+      "peerMedian": 13588.94,
       "risk": "高"
     },
     {
@@ -3248,27 +3631,34 @@
           "quota": 0.0,
           "usage": null,
           "records": 5
+        },
+        {
+          "month": "10月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
         }
       ],
       "labels": [
         "有费用但未匹配额度"
       ],
       "riskScore": 6,
-      "peerMedian": 4154.0,
+      "peerMedian": 5534.0,
       "risk": "高"
     },
     {
       "name": "王志伟",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功3组",
       "group": "客户成功3组",
-      "spent": 13224.05,
-      "quota": 16000.01,
-      "usage": 0.8265026084358696,
-      "remaining": 2775.96,
-      "records": 71,
-      "activeMonths": 4,
+      "spent": 17251.72,
+      "quota": 20000.01,
+      "usage": 0.8625855687072156,
+      "remaining": 2748.29,
+      "records": 94,
+      "activeMonths": 5,
       "cityCount": 10,
-      "refundRecords": 10,
+      "refundRecords": 11,
       "topCities": [
         {
           "name": "合肥市",
@@ -3315,8 +3705,8 @@
       ],
       "byType": {
         "机票": 1939.0,
-        "火车": 3878.5,
-        "酒店": 7406.55
+        "火车": 5859.5,
+        "酒店": 9453.22
       },
       "monthly": [
         {
@@ -3381,6 +3771,13 @@
           "quota": 4000.0,
           "usage": 1.0197075,
           "records": 33
+        },
+        {
+          "month": "10月",
+          "spent": 4027.67,
+          "quota": 4000.0,
+          "usage": 1.0069175,
+          "records": 23
         }
       ],
       "labels": [
@@ -3389,19 +3786,19 @@
         "出行城市较多"
       ],
       "riskScore": 5,
-      "peerMedian": 24265.08,
+      "peerMedian": 24673.61,
       "risk": "高"
     },
     {
       "name": "王甜甜",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功1组",
       "group": "客户成功1组",
-      "spent": 67078.99,
-      "quota": 38000.0,
-      "usage": 1.765236578947368,
-      "remaining": -29078.99,
-      "records": 137,
-      "activeMonths": 9,
+      "spent": 69719.09,
+      "quota": 44000.0,
+      "usage": 1.5845247727272727,
+      "remaining": -25719.09,
+      "records": 146,
+      "activeMonths": 10,
       "cityCount": 19,
       "refundRecords": 16,
       "topCities": [
@@ -3449,9 +3846,9 @@
         }
       ],
       "byType": {
-        "机票": 31700.0,
-        "火车": 8574.0,
-        "酒店": 26804.99
+        "机票": 32280.0,
+        "火车": 10145.5,
+        "酒店": 27293.59
       },
       "monthly": [
         {
@@ -3516,6 +3913,13 @@
           "quota": 6000.0,
           "usage": 1.3492483333333334,
           "records": 21
+        },
+        {
+          "month": "10月",
+          "spent": 2640.1,
+          "quota": 6000.0,
+          "usage": 0.44001666666666667,
+          "records": 9
         }
       ],
       "labels": [
@@ -3525,7 +3929,7 @@
         "出行城市较多"
       ],
       "riskScore": 9,
-      "peerMedian": 9383.5,
+      "peerMedian": 13588.94,
       "risk": "高"
     },
     {
@@ -3652,6 +4056,13 @@
           "quota": 0.0,
           "usage": null,
           "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
         }
       ],
       "labels": [
@@ -3667,12 +4078,12 @@
       "name": "罗宇德",
       "department": "光合新知-入校项目组/智课团队/客户成功部",
       "group": "部门直属",
-      "spent": 19503.9,
+      "spent": 23804.56,
       "quota": 0.0,
       "usage": null,
-      "remaining": -19503.9,
-      "records": 51,
-      "activeMonths": 3,
+      "remaining": -23804.56,
+      "records": 64,
+      "activeMonths": 4,
       "cityCount": 15,
       "refundRecords": 1,
       "topCities": [
@@ -3721,8 +4132,8 @@
       ],
       "byType": {
         "机票": 5440.0,
-        "火车": 4728.5,
-        "酒店": 9335.4
+        "火车": 5978.0,
+        "酒店": 12386.56
       },
       "monthly": [
         {
@@ -3787,15 +4198,21 @@
           "quota": 0.0,
           "usage": null,
           "records": 32
+        },
+        {
+          "month": "10月",
+          "spent": 4300.66,
+          "quota": 0.0,
+          "usage": null,
+          "records": 13
         }
       ],
       "labels": [
         "有费用但未匹配额度",
-        "9月费用显著上升",
         "高于同组中位数",
         "出行城市较多"
       ],
-      "riskScore": 11,
+      "riskScore": 9,
       "peerMedian": 10760.0,
       "risk": "高"
     },
@@ -3804,9 +4221,9 @@
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功2组",
       "group": "客户成功2组",
       "spent": 20377.0,
-      "quota": 24000.0,
-      "usage": 0.8490416666666667,
-      "remaining": 3623.0,
+      "quota": 30000.0,
+      "usage": 0.6792333333333334,
+      "remaining": 9623.0,
       "records": 30,
       "activeMonths": 4,
       "cityCount": 7,
@@ -3923,33 +4340,39 @@
           "quota": 6000.0,
           "usage": 0.0,
           "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 0.0,
+          "quota": 6000.0,
+          "usage": 0.0,
+          "records": 0
         }
       ],
       "labels": [
-        "接近个人限制额度",
         "高于同组中位数",
         "出行城市较多"
       ],
-      "riskScore": 6,
-      "peerMedian": 4154.0,
-      "risk": "高"
+      "riskScore": 3,
+      "peerMedian": 5534.0,
+      "risk": "中"
     },
     {
       "name": "袁连杰",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功3组",
       "group": "客户成功3组",
-      "spent": 18741.64,
-      "quota": 15999.99,
-      "usage": 1.17135323209577,
-      "remaining": -2741.65,
-      "records": 70,
-      "activeMonths": 4,
+      "spent": 24416.14,
+      "quota": 21999.99,
+      "usage": 1.1098250499204774,
+      "remaining": -2416.15,
+      "records": 89,
+      "activeMonths": 5,
       "cityCount": 19,
-      "refundRecords": 2,
+      "refundRecords": 3,
       "topCities": [
         {
           "name": "合肥市",
-          "value": 4759.0
+          "value": 6329.0
         },
         {
           "name": "玉林市",
@@ -3960,22 +4383,22 @@
           "value": 2083.22
         },
         {
+          "name": "南宁市",
+          "value": 1706.5
+        },
+        {
           "name": "福州市",
           "value": 1220.0
         },
         {
           "name": "广州市",
           "value": 1075.0
-        },
-        {
-          "name": "贵阳市",
-          "value": 1000.0
         }
       ],
       "topRoutes": [
         {
           "name": "南宁市-合肥市",
-          "value": 1520.0
+          "value": 3090.0
         },
         {
           "name": "合肥市-贵阳市",
@@ -3986,14 +4409,14 @@
           "value": 939.0
         },
         {
-          "name": "合肥市-南宁市",
-          "value": 676.5
+          "name": "上海市-南宁市",
+          "value": 790.0
         }
       ],
       "byType": {
-        "机票": 4609.0,
-        "火车": 5781.0,
-        "酒店": 8351.64
+        "机票": 6969.0,
+        "火车": 7244.5,
+        "酒店": 10202.64
       },
       "monthly": [
         {
@@ -4058,26 +4481,34 @@
           "quota": 6000.0,
           "usage": 1.06725,
           "records": 26
+        },
+        {
+          "month": "10月",
+          "spent": 5674.5,
+          "quota": 6000.0,
+          "usage": 0.94575,
+          "records": 19
         }
       ],
       "labels": [
         "超过个人限制额度",
+        "退款/退票记录较多",
         "出行城市较多"
       ],
-      "riskScore": 6,
-      "peerMedian": 24265.08,
+      "riskScore": 7,
+      "peerMedian": 24673.61,
       "risk": "高"
     },
     {
       "name": "许梦露",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功2组",
       "group": "客户成功2组",
-      "spent": 4154.0,
-      "quota": 20000.0,
-      "usage": 0.2077,
-      "remaining": 15846.0,
-      "records": 31,
-      "activeMonths": 4,
+      "spent": 4322.0,
+      "quota": 24000.0,
+      "usage": 0.18008333333333335,
+      "remaining": 19678.0,
+      "records": 33,
+      "activeMonths": 5,
       "cityCount": 4,
       "refundRecords": 0,
       "topCities": [
@@ -4118,7 +4549,7 @@
       ],
       "byType": {
         "机票": 0,
-        "火车": 2966.0,
+        "火车": 3134.0,
         "酒店": 1188.0
       },
       "monthly": [
@@ -4184,27 +4615,34 @@
           "quota": 4000.0,
           "usage": 0.0,
           "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 168.0,
+          "quota": 4000.0,
+          "usage": 0.042,
+          "records": 2
         }
       ],
       "labels": [
         "暂无异常"
       ],
       "riskScore": 0,
-      "peerMedian": 4154.0,
+      "peerMedian": 5534.0,
       "risk": "低"
     },
     {
       "name": "郭磊磊",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功3组",
       "group": "客户成功3组",
-      "spent": 39186.38,
-      "quota": 34000.0,
-      "usage": 1.1525405882352942,
-      "remaining": -5186.38,
-      "records": 166,
-      "activeMonths": 9,
+      "spent": 44767.88,
+      "quota": 38000.0,
+      "usage": 1.178102105263158,
+      "remaining": -6767.88,
+      "records": 194,
+      "activeMonths": 10,
       "cityCount": 24,
-      "refundRecords": 5,
+      "refundRecords": 7,
       "topCities": [
         {
           "name": "苏州市",
@@ -4219,12 +4657,12 @@
           "value": 4809.52
         },
         {
-          "name": "昭通市",
-          "value": 2526.0
+          "name": "南宁市",
+          "value": 3088.0
         },
         {
-          "name": "南宁市",
-          "value": 2158.0
+          "name": "昭通市",
+          "value": 2526.0
         },
         {
           "name": "镇江市",
@@ -4234,7 +4672,7 @@
       "topRoutes": [
         {
           "name": "杭州市-南宁市",
-          "value": 1870.0
+          "value": 2800.0
         },
         {
           "name": "杭州市-西双版纳傣族自治州",
@@ -4250,9 +4688,9 @@
         }
       ],
       "byType": {
-        "机票": 12416.0,
-        "火车": 7772.5,
-        "酒店": 18997.88
+        "机票": 13346.0,
+        "火车": 9095.0,
+        "酒店": 22326.88
       },
       "monthly": [
         {
@@ -4317,28 +4755,133 @@
           "quota": 4000.0,
           "usage": 1.965,
           "records": 32
+        },
+        {
+          "month": "10月",
+          "spent": 5581.5,
+          "quota": 4000.0,
+          "usage": 1.395375,
+          "records": 28
         }
       ],
       "labels": [
         "超过个人限制额度",
-        "9月费用显著上升",
+        "高于同组中位数",
         "退款/退票记录较多",
         "出行城市较多"
       ],
       "riskScore": 9,
-      "peerMedian": 24265.08,
+      "peerMedian": 24673.61,
+      "risk": "高"
+    },
+    {
+      "name": "陆逸宇",
+      "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功3组",
+      "group": "客户成功3组",
+      "spent": 2196.08,
+      "quota": 0.0,
+      "usage": null,
+      "remaining": -2196.08,
+      "records": 8,
+      "activeMonths": 1,
+      "cityCount": 0,
+      "refundRecords": 0,
+      "topCities": [],
+      "topRoutes": [],
+      "byType": {
+        "机票": 0,
+        "火车": 523.0,
+        "酒店": 1673.08
+      },
+      "monthly": [
+        {
+          "month": "1月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "2月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "3月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "4月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "5月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "6月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "7月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "8月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "9月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
+        },
+        {
+          "month": "10月",
+          "spent": 2196.08,
+          "quota": 0.0,
+          "usage": null,
+          "records": 8
+        }
+      ],
+      "labels": [
+        "有费用但未匹配额度"
+      ],
+      "riskScore": 6,
+      "peerMedian": 24673.61,
       "risk": "高"
     },
     {
       "name": "高若菲",
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功3组",
       "group": "客户成功3组",
-      "spent": 24265.08,
-      "quota": 28000.0,
-      "usage": 0.8666100000000001,
-      "remaining": 3734.92,
-      "records": 122,
-      "activeMonths": 7,
+      "spent": 24931.08,
+      "quota": 32000.0,
+      "usage": 0.77909625,
+      "remaining": 7068.92,
+      "records": 124,
+      "activeMonths": 8,
       "cityCount": 13,
       "refundRecords": 7,
       "topCities": [
@@ -4387,7 +4930,7 @@
       ],
       "byType": {
         "机票": 1890.0,
-        "火车": 5188.0,
+        "火车": 5854.0,
         "酒店": 17187.08
       },
       "monthly": [
@@ -4453,16 +4996,22 @@
           "quota": 4000.0,
           "usage": 0.905875,
           "records": 19
+        },
+        {
+          "month": "10月",
+          "spent": 666.0,
+          "quota": 4000.0,
+          "usage": 0.1665,
+          "records": 2
         }
       ],
       "labels": [
-        "接近个人限制额度",
         "退款/退票记录较多",
         "出行城市较多"
       ],
-      "riskScore": 5,
-      "peerMedian": 24265.08,
-      "risk": "高"
+      "riskScore": 2,
+      "peerMedian": 24673.61,
+      "risk": "低"
     },
     {
       "name": "龙顺志",
@@ -4588,6 +5137,13 @@
           "quota": 0.0,
           "usage": null,
           "records": 10
+        },
+        {
+          "month": "10月",
+          "spent": 0.0,
+          "quota": 0.0,
+          "usage": null,
+          "records": 0
         }
       ],
       "labels": [
@@ -4595,7 +5151,7 @@
         "出行城市较多"
       ],
       "riskScore": 7,
-      "peerMedian": 9383.5,
+      "peerMedian": 13588.94,
       "risk": "高"
     }
   ]

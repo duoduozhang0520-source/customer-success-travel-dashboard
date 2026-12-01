@@ -124,8 +124,8 @@ for name in all_people:
             month_quota = q2_quota / 3
         else:
             month_quota = q3_quota / 3
-        if quota_row is None and first_travel_month in MONTHS[10:month_index]:
-            month_quota = 4000
+        if quota_row is None and first_travel_month in MONTHS[:month_index]:
+            month_quota = 6000 if name in {"罗宇德", "罗宇徳"} else 4000
         monthly.append(
             {
                 "month": month,

@@ -39,7 +39,7 @@
 </head>
 <body>
 <header class="hero"><div class="wrap"><div><h1>客户成功部-分贝通看板</h1><p>交付分析 · 差旅投入、额度执行与出行覆盖诊断</p></div><div class="badges"><span class="badge">当前截至2026年11月</span><span class="badge" id="peopleBadge"></span></div></div></header>
-<div class="method"><div class="wrap"><div class="method-title">口径说明</div><div class="method-row"><span class="method-label">费用范围</span><span>仅包括国内机票、火车和酒店，统称差旅，无用车部分</span></div><div class="method-row"><span class="method-label">金额口径</span><span>企业支付净额，包含退款、退票等负向冲减</span></div><div class="method-row"><span class="method-label">覆盖口径</span><span>城市与路线描述交付出行覆盖，不代表交付结果或质量</span></div></div></div>
+<div class="method"><div class="wrap"><div class="method-title">口径说明</div><div class="method-row"><span class="method-label">费用范围</span><span>仅包括国内机票、火车和酒店，统称差旅，无用车部分</span></div><div class="method-row"><span class="method-label">金额口径</span><span>企业支付净额，包含退款、退票等负向冲减</span></div><div class="method-row"><span class="method-label">新增人员额度</span><span>自2026年11月起，未匹配底表的新增人员从首次出现差旅记录的月份起按 ¥4,000/月计算</span></div><div class="method-row"><span class="method-label">覆盖口径</span><span>城市与路线描述交付出行覆盖，不代表交付结果或质量</span></div></div></div>
 <main class="wrap">
   <section class="grid kpis" id="kpis"></section>
   <section class="panel section"><h2 class="section-title">管理结论</h2><div class="panel-body conclusions" id="conclusions"></div></section>
@@ -55,7 +55,7 @@
 const money=n=>'¥'+Math.round(Number(n||0)).toLocaleString('zh-CN'),pct=n=>n==null?'—':(n*100).toFixed(1)+'%',esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const list=x=>x?.map(v=>esc(v.name)).join('、')||'—',status=n=>n==null?'':n>1?'high':n>=.8?'mid':'low',td=(v,c='')=>`<td class="${c}">${v}</td>`;
 const table=(heads,rows)=>`<div class="table-wrap"><table><thead><tr>${heads.map(h=>`<th class="${h[1]||''}">${h[0]}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
-fetch('./data.json?v=november-data-20261201').then(r=>r.json()).then(DATA=>{
+fetch('./data.json?v=november-quota-4000').then(r=>r.json()).then(DATA=>{
  const S=DATA.summary,P=DATA.people,M=DATA.monthly,G=DATA.groups;
  generatedAt.textContent=DATA.generatedAt;peopleBadge.textContent=`${S.expensePeople}名有费用人员 / ${S.people}名额度人员`;
  const k=[['累计差旅净费用',money(S.spent),'国内机票、火车、酒店',''],['部门额度使用率',pct(S.usage),'个人限制额度合计 '+money(S.quota),'green'],['个人超额金额',money(S.overrunTotal),S.overPeople+' 人超过个人限制额度','red'],['个人超额人数',S.overPeople+'人','需结合实际交付任务确认','red'],['接近额度人数',S.nearPeople+'人','个人使用率达到80%–100%','blue'],['前5人费用占比',pct(S.top5Share),'关注费用集中情况','red'],['差旅消费记录',S.records+'条','不等同于出差次数','blue'],['出行覆盖城市',S.cities+'个','不代表交付结果','blue']];

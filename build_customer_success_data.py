@@ -113,6 +113,7 @@ for name in all_people:
 
     q2_quota = number(quota_row.get("二季度额度（5-7月）", 0)) if quota_row is not None else 0
     q3_quota = number(quota_row.get("3季度额度（8-10月）", 0)) if quota_row is not None else 0
+    first_travel_month = next((month for month in MONTHS if month in rows["月份"].values), None)
     monthly = []
     for month_index, month in enumerate(MONTHS, 1):
         month_rows = rows[rows["月份"] == month]
@@ -123,6 +124,8 @@ for name in all_people:
             month_quota = q2_quota / 3
         else:
             month_quota = q3_quota / 3
+        if quota_row is None and first_travel_month in MONTHS[10:month_index]:
+            month_quota = 4000
         monthly.append(
             {
                 "month": month,

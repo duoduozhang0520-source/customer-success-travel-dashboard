@@ -10,16 +10,16 @@
     "people": 38,
     "expensePeople": 38,
     "spent": 682875.55,
-    "quota": 708000.0,
-    "usage": 0.9645134887005651,
-    "remaining": 25124.45,
+    "quota": 712000.0,
+    "usage": 0.9590948735955057,
+    "remaining": 29124.45,
     "records": 2626,
     "cities": 68,
-    "warningPeople": 24,
+    "warningPeople": 23,
     "nearPeople": 3,
     "overPeople": 6,
-    "overrunTotal": 177820.61,
-    "unusedTotal": 202945.06,
+    "overrunTotal": 177671.61,
+    "unusedTotal": 206796.06,
     "top5Share": 0.379902004106019,
     "top10Share": 0.5746449847267192,
     "typeTotals": {
@@ -122,8 +122,8 @@
     {
       "month": "11月",
       "spent": 86280.15,
-      "quota": 74000.0,
-      "usage": 1.165947972972973,
+      "quota": 78000.0,
+      "usage": 1.106155769230769,
       "records": 369,
       "people": 24,
       "cities": 66
@@ -149,12 +149,12 @@
       "people": 10,
       "expensePeople": 10,
       "spent": 84709.91,
-      "quota": 72000.01,
-      "usage": 1.1765263643713384,
-      "remaining": -12709.9,
+      "quota": 76000.01,
+      "usage": 1.1146039322889565,
+      "remaining": -8709.9,
       "records": 284,
       "cities": 17,
-      "warningPeople": 9,
+      "warningPeople": 8,
       "overPeople": 0,
       "nearPeople": 1
     },
@@ -4930,9 +4930,9 @@
       "department": "光合新知-入校项目组/智课团队/客户成功部/客户成功2组",
       "group": "客户成功2组",
       "spent": 149.0,
-      "quota": 0.0,
-      "usage": null,
-      "remaining": -149.0,
+      "quota": 4000.0,
+      "usage": 0.03725,
+      "remaining": 3851.0,
       "records": 2,
       "activeMonths": 1,
       "cityCount": 2,
@@ -5036,17 +5036,17 @@
         {
           "month": "11月",
           "spent": 149.0,
-          "quota": 0.0,
-          "usage": null,
+          "quota": 4000,
+          "usage": 0.03725,
           "records": 2
         }
       ],
       "labels": [
-        "有费用但未匹配额度"
+        "暂无异常"
       ],
-      "riskScore": 6,
+      "riskScore": 0,
       "peerMedian": 6854.49,
-      "risk": "高"
+      "risk": "低"
     },
     {
       "name": "郭磊磊",
